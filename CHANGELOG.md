@@ -10,3 +10,5 @@ Descargo el dataset y analizo los tipos de datos y valores nulos.
 Normalizo y guardo el dataset en la ruta data/interim/speeding_fines.
 #### 2026-04-19 Agrego:
 Agrego la clase FineAnalyzer y sus metodos correspondientes
+#### 2026-04-20 Agrego:
+Desarrollo los gráficos y los guardo dentro de la carpeta data/interim/plots
