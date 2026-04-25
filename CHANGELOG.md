@@ -8,3 +8,5 @@ Inicialización de GIT y Arquitectura del proyecto.
 Descargo el dataset y analizo los tipos de datos y valores nulos.
 #### 2026-04-17 Agrego:
 Normalizo y guardo el dataset en la ruta data/interim/speeding_fines.
+#### 2026-04-19 Agrego:
+Agrego la clase FineAnalyzer y sus metodos correspondientes
