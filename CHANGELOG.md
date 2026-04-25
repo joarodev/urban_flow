@@ -14,3 +14,5 @@ Agrego la clase FineAnalyzer y sus metodos correspondientes
 Desarrollo los gráficos y los guardo dentro de la carpeta data/interim/plots
 #### 2026-04-21 Agrego:
 Cálculo de los porcentajes de infracciones a la hora 00:00 y la fecha 1932-01-01
+#### 2026-04-21 Agrego:
+Desarrollo el archivo Readme.md
