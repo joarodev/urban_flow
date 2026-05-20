@@ -16,3 +16,5 @@ Desarrollo los gráficos y los guardo dentro de la carpeta data/interim/plots
 Cálculo de los porcentajes de infracciones a la hora 00:00 y la fecha 1932-01-01
 #### 2026-04-21 Agrego:
 Desarrollo el archivo Readme.md
+#### 2026-04-12 Agrego:
+repositorio de imagenes urban_flow_plates
