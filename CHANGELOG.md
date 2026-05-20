@@ -18,3 +18,5 @@ Cálculo de los porcentajes de infracciones a la hora 00:00 y la fecha 1932-01-0
 Desarrollo el archivo Readme.md
 #### 2026-04-12 Agrego:
 repositorio de imagenes urban_flow_plates
+#### 2026-04-13 Agrego:
+ Listo las imagenes para obtener su tamaño y desarrollo una función para obtener 8 imagenes aleatorias 
