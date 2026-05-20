@@ -20,3 +20,5 @@ Desarrollo el archivo Readme.md
 repositorio de imagenes urban_flow_plates
 #### 2026-04-13 Agrego:
  Listo las imagenes para obtener su tamaño y desarrollo una función para obtener 8 imagenes aleatorias 
+#### 2026-04-14 Agrego:
+ Conversión de imágenes a escala de grises, suavizado y detección de bordes con Canny.
